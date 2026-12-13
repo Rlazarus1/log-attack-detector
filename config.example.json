@@ -1,0 +1,7 @@
+{
+  "ssh_bruteforce": { "threshold": 5, "window_seconds": 60, "success_lookahead_seconds": 300 },
+  "port_scan": { "threshold": 15, "window_seconds": 60 },
+  "host_sweep": { "threshold": 10, "window_seconds": 60 },
+  "web_dir_bruteforce": { "threshold": 20, "window_seconds": 60 },
+  "allowlist": ["10.0.0.0/24", "127.0.0.1"]
+}
