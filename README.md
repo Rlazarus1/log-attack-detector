@@ -166,3 +166,7 @@ tests/           pytest tests
 ## Tech
 
 Python 3 (standard library only: `re`, `datetime`, `ipaddress`, `argparse`, `json`, `csv`), pytest.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
